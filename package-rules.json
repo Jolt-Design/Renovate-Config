@@ -36,6 +36,13 @@
       "matchPackageNames": ["joltdesign/php", "joltdesign/wp-cli"]
     },
     {
+      "description": "Update Playwright Test and its browser image together, as their versions must match",
+      "groupName": "Playwright",
+      "groupSlug": "playwright",
+      "matchPackageNames": ["@playwright/test", "mcr.microsoft.com/playwright"],
+      "minimumGroupSize": 2
+    },
+    {
       "groupName": "Biome",
       "groupSlug": "biome",
       "matchPackageNames": ["@biomejs/biome", "npm:@biomejs/biome"],
